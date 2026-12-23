@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Browser tab title and the description shown by search engines -->
+  <title>Fifian Teja Irawan | Computer Science Student</title>
+  <meta name="description" content="Portfolio of Fifian Teja Irawan, a Computer Science undergraduate at Bina Nusantara University seeking internships and entry-level opportunities in software and web development.">
+  <link rel="icon" href="images/favicon.png">
+
+  <!-- Fonts: Playfair Display (headings) and Source Sans 3 (body text).
+       If there is no internet connection, the site falls back to Georgia and a system font. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<!--
+  HOW TO FINISH THIS PAGE
+  Search this file (Ctrl + F) for the word "ADD". Every missing item is marked:
+    ADD LINK HERE   - replace href="#" with the real link, then change the visible text
+    ADD DATES HERE  - the dates of your internship
+    ADD PHOTO / ADD IMAGE - put your picture in the images/ folder and change the src
+-->
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ========== NAVIGATION (stays at the top while scrolling) ========== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="site-name" href="#home">Fifian Teja Irawan</a>
+
+      <!-- This button only appears on small screens -->
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ========== 1. HOME ========== -->
+    <section class="hero" id="home">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1>Fifian Teja Irawan</h1>
+          <p class="hero-title">Computer Science undergraduate, Bina Nusantara University</p>
+          <p class="hero-tagline">I build web projects and document them clearly. I am looking for internships and entry-level opportunities in software and web development.</p>
+          <div class="button-row">
+            <a class="button button-primary" href="#projects">View Projects</a>
+            <a class="button button-outline" href="#contact">Contact Me</a>
+          </div>
+        </div>
+
+        <img class="hero-photo" src="images/profile.jpeg" width="1152" height="648" alt="Portrait of Fifian Teja Irawan">
+      </div>
+    </section>
+
+    <!-- ========== 2. ABOUT ========== -->
+    <section class="section" id="about">
+      <div class="container split">
+        <h2>About</h2>
+        <div>
+          <p class="bio">I am a Computer Science student who builds web projects, writes clear project documentation, and enjoys helping others learn. My experience includes volunteering as a tutor for elementary students and working as a shop cashier.</p>
+
+          <h3 class="subheading">Education</h3>
+          <div class="education">
+            <div>
+              <h4>Bina Nusantara University</h4>
+              <p>Undergraduate in Computer Science</p>
+              <p class="muted">Alam Sutera, Tangerang</p>
+            </div>
+            <div class="education-meta">
+              <p>September 2025 – present</p>
+              <p>GPA 3.56</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 3. SKILLS ========== -->
+    <!-- To add a skill, copy one <li> line and change the text. -->
+    <section class="section section-gray" id="skills">
+      <div class="container split">
+        <h2>Skills</h2>
+        <div class="skill-groups">
+          <div>
+            <h3>Programming</h3>
+            <ul>
+              <li>C</li>
+              <li>Python</li>
+              <li>Java</li>
+              <li>SQL</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Tools</h3>
+            <ul>
+              <li>GitHub</li>
+              <li>Google Colab</li>
+              <li>Figma</li>
+              <li>Microsoft Word and Excel</li>
+              <li>Google Sheets and Docs</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Soft Skills</h3>
+            <ul>
+              <li>Effective communication</li>
+              <li>Project documentation</li>
+              <li>Concise report writing</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 4. PROJECTS ========== -->
+    <!-- Each <article> is one project card. To add a project, copy a whole <article> block. -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-intro">
+          <h2>Projects</h2>
+          <p class="muted">Bina Nusantara University, 2025 – present</p>
+        </div>
+
+        <div class="project-grid">
+
+          <!-- Project 1 -->
+          <article class="card">
+            <a class="card-image" href="images/mlxWichDemo.mp4" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+              <img src="images/mlxWich.png.jpg" width="1899" height="866" alt="">
+            </a>
+            <div class="card-body">
+              <p class="card-label">Online store · Sandwich shop</p>
+              <h3>MlxWich</h3>
+              <p>A website mock-up where customers can buy a product and see the store location.</p>
+              <ul class="tags" aria-label="Built with">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+              </ul>
+              <a class="card-link" href="images/mlxWichDemo.mp4" target="_blank" rel="noopener">Watch demo video <span aria-hidden="true">&rarr;</span></a>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="card">
+            <a class="card-image" href="https://fifian361.github.io/projek-HCI/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+              <img src="images/grapefruit_gratefull.jpg" width="1898" height="869" alt="">
+            </a>
+            <div class="card-body">
+              <p class="card-label">Company website · UMKM</p>
+              <h3>Grateful Grapefruit</h3>
+              <p>A company website mock-up for a small local film, music and trinket shop, helping customers learn about the business and its products.</p>
+              <ul class="tags" aria-label="Built with">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+              </ul>
+              <a class="card-link" href="https://fifian361.github.io/projek-HCI/" target="_blank" rel="noopener">View live site <span aria-hidden="true">&rarr;</span></a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 5. EXPERIENCE ========== -->
+    <!-- Each <li class="timeline-item"> is one entry in the timeline. -->
+    <section class="section section-gray" id="experience">
+      <div class="container split">
+        <h2>Experience</h2>
+        <ol class="timeline">
+
+          <li class="timeline-item">
+            <p class="timeline-date">Feb – Apr 2026</p>
+            <h3>TFI Volunteer</h3>
+            <p>Tutored elementary students in Math and English.</p>
+          </li>
+
+          <li class="timeline-item">
+            <!-- Replace this whole line with your dates, for example:
+                 <p class="timeline-date">Jun – Aug 2025</p> -->
+            <p class="timeline-date">ADD DATES HERE</p>
+            <h3>Intern, CV Mega Electric</h3>
+            <p class="muted">Lamp shop, Batam</p>
+            <p>Worked as a cashier.</p>
+          </li>
+
+          <li class="timeline-item">
+            <p class="timeline-date">2022 – 2025</p>
+            <h3>Yos Sudarso High School</h3>
+            <p class="muted">Student activities</p>
+            <ul class="activity-list">
+              <li>Decorated the Photography Club booth.</li>
+              <li>Took part in the SMAKYS Traditional Dance Club and performed at a church opening ceremony.</li>
+              <li>Decorated and promoted the traditional dance club booth.</li>
+            </ul>
+          </li>
+
+        </ol>
+      </div>
+    </section>
+
+    <!-- ========== 6. CONTACT ========== -->
+    <section class="section section-navy" id="contact">
+      <div class="container split">
+        <h2>Contact</h2>
+        <div>
+          <p class="contact-lead">If you have an internship or entry-level role in software or web development, I would be glad to hear from you.</p>
+          <dl class="contact-list">
+            <div>
+              <dt>Email</dt>
+              <dd><a href="mailto:fifian.irawan@binus.ac.id">fifian.irawan@binus.ac.id</a></dd>
+            </div>
+            <div>
+              <dt>LinkedIn</dt>
+              <!-- Replace # with your LinkedIn address, then change the visible text -->
+              <dd><a href="#">ADD LINK HERE</a></dd>
+            </div>
+            <div>
+              <dt>GitHub</dt>
+              <!-- Replace # with your GitHub address, then change the visible text -->
+              <dd><a href="#">ADD LINK HERE</a></dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== 7. FOOTER ========== -->
+  <footer class="site-footer">
+    <div class="container">
+      <!-- script.js keeps the year up to date -->
+      <p>&copy; <span id="year">2026</span> Fifian Teja Irawan. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,668 @@
+/* ==========================================================
+   Portfolio styles for Fifian Teja Irawan
+
+   Contents
+   1. Settings (colors, fonts)   6. Skills
+   2. Base styles                7. Projects
+   3. Header and navigation      8. Experience timeline
+   4. Home                       9. Contact and footer
+   5. Sections and About        10. Smaller screens
+   ========================================================== */
+
+/* ---------- 1. Settings: change colors and fonts here ---------- */
+:root {
+  --navy: #14284b;
+  --navy-dark: #0d1c37;
+  --white: #ffffff;
+  --gray-light: #f4f5f7;   /* section backgrounds */
+  --gray-line: #d9dde4;    /* thin lines and borders */
+  --text: #2c3545;
+  --text-muted: #5a6475;
+  --gold: #b8964a;         /* the single accent color */
+
+  --font-heading: "Playfair Display", Georgia, "Times New Roman", serif;
+  --font-body: "Source Sans 3", "Segoe UI", Arial, sans-serif;
+
+  --header-height: 72px;
+}
+
+/* ---------- 2. Base styles ---------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  /* Stops the sticky header from covering section headings */
+  scroll-padding-top: var(--header-height);
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--white);
+  color: var(--text);
+  font-family: var(--font-body);
+  font-size: 1.125rem;
+  line-height: 1.65;
+}
+
+h1, h2, h3, h4, p, ul, ol, dl, dd {
+  margin: 0;
+  padding: 0;
+}
+
+ul, ol {
+  list-style: none;
+}
+
+h1, h2, h3, h4 {
+  color: var(--navy);
+  font-family: var(--font-heading);
+  font-weight: 600;
+  line-height: 1.2;
+  text-wrap: balance;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: var(--navy);
+  text-underline-offset: 0.25em;
+}
+
+/* Visible outline for people who navigate with the keyboard */
+:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 3px;
+}
+
+.container {
+  width: 100%;
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 0 32px;
+}
+
+.muted {
+  color: var(--text-muted);
+}
+
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: 16px;
+  z-index: 20;
+  padding: 10px 16px;
+  background: var(--navy);
+  color: var(--white);
+}
+
+.skip-link:focus {
+  top: 12px;
+}
+
+/* ---------- 3. Header and navigation ---------- */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--white);
+  border-bottom: 1px solid var(--gray-line);
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  min-height: var(--header-height);
+}
+
+.site-name {
+  font-family: var(--font-heading);
+  font-size: 1.25rem;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.site-nav ul {
+  display: flex;
+  gap: 32px;
+}
+
+.site-nav a {
+  display: block;
+  padding: 8px 0;
+  border-bottom: 2px solid transparent;
+  color: var(--text-muted);
+  font-size: 1.0625rem;
+  text-decoration: none;
+  transition: color 0.2s, border-color 0.2s;
+}
+
+.site-nav a:hover {
+  color: var(--navy);
+}
+
+/* script.js adds "active" to the link of the section on screen */
+.site-nav a.active {
+  border-bottom-color: var(--gold);
+  color: var(--navy);
+}
+
+.menu-button {
+  display: none; /* shown on small screens, see part 10 */
+  min-height: 44px;
+  padding: 0 16px;
+  background: var(--white);
+  border: 1px solid var(--navy);
+  border-radius: 2px;
+  color: var(--navy);
+  font: inherit;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+/* ---------- 4. Home ---------- */
+.hero {
+  padding: 88px 0 104px;
+}
+
+.hero-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 340px;
+  align-items: center;
+  gap: 88px;
+}
+
+.hero h1 {
+  font-size: clamp(2.75rem, 6vw, 4.5rem);
+  line-height: 1.08;
+}
+
+.hero-title {
+  margin-top: 24px;
+  color: var(--navy);
+  font-size: 1.375rem;
+  line-height: 1.4;
+}
+
+.hero-tagline {
+  max-width: 34em;
+  margin-top: 12px;
+  color: var(--text-muted);
+  font-size: 1.1875rem;
+}
+
+.hero-photo {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: 50% 40%; /* keeps the face in the middle of the crop */
+  border-bottom: 4px solid var(--gold);
+}
+
+.button-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 36px;
+}
+
+.button {
+  display: inline-block;
+  padding: 12px 28px;
+  border: 1px solid var(--navy);
+  border-radius: 2px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.button-primary {
+  background: var(--navy);
+  color: var(--white);
+}
+
+.button-primary:hover {
+  background: var(--navy-dark);
+}
+
+.button-outline:hover {
+  background: var(--gray-light);
+}
+
+/* ---------- 5. Sections and About ---------- */
+.section {
+  padding: 104px 0;
+}
+
+.section-gray {
+  background: var(--gray-light);
+}
+
+/* About follows Home on the same white background, so a line separates them */
+#about {
+  border-top: 1px solid var(--gray-line);
+}
+
+.section h2 {
+  font-size: clamp(2rem, 4vw, 2.5rem);
+}
+
+/* Heading on the left, content on the right */
+.split {
+  display: grid;
+  grid-template-columns: 260px minmax(0, 1fr);
+  gap: 64px;
+}
+
+.bio {
+  max-width: 36em;
+  font-size: 1.25rem;
+}
+
+.subheading {
+  margin-top: 56px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--gray-line);
+  font-size: 1.5rem;
+}
+
+.education {
+  display: flex;
+  justify-content: space-between;
+  gap: 32px;
+  padding-top: 20px;
+}
+
+.education h4 {
+  margin-bottom: 4px;
+  font-family: var(--font-body);
+  font-size: 1.1875rem;
+}
+
+.education-meta {
+  flex-shrink: 0;
+  text-align: right;
+}
+
+/* ---------- 6. Skills ---------- */
+.skill-groups {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 40px;
+}
+
+.skill-groups h3 {
+  padding-bottom: 12px;
+  border-bottom: 2px solid var(--navy);
+  font-size: 1.375rem;
+}
+
+.skill-groups li {
+  padding: 10px 0;
+  border-bottom: 1px solid var(--gray-line);
+  line-height: 1.4;
+}
+
+/* ---------- 7. Projects ---------- */
+.section-intro {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px 24px;
+  margin-bottom: 48px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--gray-line);
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 40px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: var(--white);
+  border: 1px solid var(--gray-line);
+  border-radius: 6px;
+  transition: border-color 0.2s, box-shadow 0.2s, transform 0.2s;
+}
+
+.card:hover {
+  border-color: var(--navy);
+  box-shadow: 0 12px 28px rgba(20, 40, 75, 0.12);
+  transform: translateY(-3px);
+}
+
+/* Screenshot area: same height on every card, the top of the page stays visible */
+.card-image {
+  display: block;
+  overflow: hidden;
+  background: var(--gray-light);
+  border-bottom: 1px solid var(--gray-line);
+}
+
+.card-image img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  object-position: top center;
+  transition: transform 0.4s;
+}
+
+.card:hover .card-image img {
+  transform: scale(1.03);
+}
+
+.card-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 28px 32px 32px;
+}
+
+.card-label {
+  margin-bottom: 8px;
+  color: #8a6d2b; /* darker gold so the small label stays readable */
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.card h3 {
+  margin-bottom: 12px;
+  font-size: 1.625rem;
+}
+
+.card-body > p:not(.card-label) {
+  color: var(--text-muted);
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 20px 0 28px;
+}
+
+.tags li {
+  padding: 3px 12px;
+  background: var(--gray-light);
+  border: 1px solid var(--gray-line);
+  border-radius: 999px;
+  color: var(--navy);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.card-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: auto; /* keeps the links lined up across the cards */
+  padding: 10px 20px;
+  border: 1px solid var(--navy);
+  border-radius: 2px;
+  font-size: 1rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.card-link:hover {
+  background: var(--navy);
+  color: var(--white);
+}
+
+.card-link span {
+  transition: transform 0.2s;
+}
+
+.card-link:hover span {
+  transform: translateX(3px);
+}
+
+/* ---------- 8. Experience timeline ---------- */
+.timeline {
+  border-left: 1px solid #b9c0cc;
+}
+
+.timeline-item {
+  position: relative;
+  padding: 0 0 56px 40px;
+}
+
+.timeline-item:last-child {
+  padding-bottom: 0;
+}
+
+/* The gold dot on the line */
+.timeline-item::before {
+  content: "";
+  position: absolute;
+  top: 9px;
+  left: -7px;
+  width: 13px;
+  height: 13px;
+  background: var(--gold);
+  border: 3px solid var(--gray-light);
+  border-radius: 50%;
+  box-sizing: border-box;
+}
+
+.timeline-date {
+  color: var(--text-muted);
+}
+
+.timeline-item h3 {
+  margin: 4px 0 6px;
+  font-size: 1.5rem;
+}
+
+.activity-list {
+  max-width: 36em;
+  margin-top: 8px;
+  padding-left: 1.1em;
+  list-style: disc;
+}
+
+.activity-list li {
+  margin-top: 6px;
+}
+
+/* ---------- 9. Contact and footer ---------- */
+.section-navy {
+  background: var(--navy);
+  color: var(--white);
+}
+
+.section-navy h2,
+.section-navy a {
+  color: var(--white);
+}
+
+.contact-lead {
+  max-width: 32em;
+  font-size: 1.25rem;
+}
+
+.contact-list {
+  margin-top: 40px;
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.contact-list > div {
+  display: grid;
+  grid-template-columns: 120px minmax(0, 1fr);
+  gap: 16px;
+  padding: 16px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.contact-list dt {
+  color: #c3cbd9;
+}
+
+.contact-list dd {
+  overflow-wrap: anywhere;
+}
+
+.contact-list a:hover {
+  text-decoration-color: var(--gold);
+  text-decoration-thickness: 2px;
+}
+
+.site-footer {
+  padding: 28px 0;
+  background: var(--navy-dark);
+  color: #c3cbd9;
+  font-size: 1rem;
+}
+
+/* ---------- 10. Smaller screens ---------- */
+
+/* Tablets */
+@media (max-width: 960px) {
+  .hero-inner {
+    grid-template-columns: minmax(0, 1fr) 260px;
+    gap: 48px;
+  }
+
+  .split {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 36px;
+  }
+
+  .project-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px;
+  }
+
+  .card-body {
+    padding: 24px;
+  }
+}
+
+/* Phones and small tablets: the navigation becomes a menu */
+@media (max-width: 800px) {
+  .menu-button {
+    display: block;
+  }
+
+  .site-nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    max-height: calc(100vh - var(--header-height));
+    overflow-y: auto;
+    background: var(--white);
+    border-bottom: 1px solid var(--gray-line);
+  }
+
+  /* script.js adds "open" when the Menu button is pressed */
+  .site-nav.open {
+    display: block;
+  }
+
+  .site-nav ul {
+    display: block;
+    padding: 8px 32px 16px;
+  }
+
+  .site-nav li + li {
+    border-top: 1px solid var(--gray-line);
+  }
+
+  .site-nav a {
+    padding: 12px 0;
+    border-bottom: 0;
+  }
+
+  .site-nav a.active {
+    font-weight: 600;
+  }
+}
+
+@media (max-width: 640px) {
+  :root {
+    --header-height: 64px;
+  }
+
+  .container {
+    padding: 0 20px;
+  }
+
+  .site-nav ul {
+    padding: 8px 20px 16px;
+  }
+
+  .hero {
+    padding: 56px 0 72px;
+  }
+
+  .section {
+    padding: 72px 0;
+  }
+
+  .hero-inner,
+  .skill-groups,
+  .project-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .hero-photo {
+    max-width: 260px;
+  }
+
+  .education {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .education-meta {
+    text-align: left;
+  }
+
+  .timeline-item {
+    padding-left: 28px;
+  }
+
+  .contact-list > div {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2px;
+  }
+}
+
+/* Turns off movement for visitors who ask their device for less motion */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  * {
+    transition: none !important;
+  }
+
+  .card:hover,
+  .card:hover .card-image img {
+    transform: none;
+  }
+}
